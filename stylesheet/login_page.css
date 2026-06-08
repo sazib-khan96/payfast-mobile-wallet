@@ -1,0 +1,66 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+:root {
+  --bgColor: #f1f2f6;
+  --btnColor: #5352ed;
+  --textColor: #ffffff;
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+}
+body {
+  background-color: var(--bgColor);
+  margin: 0 auto;
+}
+.main_login_container {
+  max-width: 668px;
+  height: 100vh;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 12px;
+}
+.mobile_container input,
+.password_container input {
+  display: block;
+  padding: 8px;
+  margin-top: 5px;
+  width: 100%;
+  outline: none;
+  border: none;
+  background-color: var(--textColor);
+}
+.mobile_container label,
+.password_container label {
+  font-weight: bold;
+}
+.mobile_container {
+  border-bottom: 1px solid black;
+}
+.password_container {
+  margin-top: 10px;
+  border-bottom: 1px solid black;
+}
+
+.login_btn_container {
+  margin-top: 20px;
+}
+.login_btn_container button {
+  padding: 10px 24px;
+  width: 100%;
+  background-color: var(--btnColor);
+  border: none;
+  color: var(--textColor);
+  font-weight: 500;
+  cursor: pointer;
+}
+#my_form {
+  background-color: var(--textColor);
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 5px 5px 20px 0 rgba(0, 0, 0, 8%);
+}

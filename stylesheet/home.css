@@ -1,0 +1,192 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+:root {
+  --bgColor: #f1f2f6;
+  --btnColor: #5352ed;
+  --textColor: #ffffff;
+  --hoverColor: #8890f91a;
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+}
+body {
+  background-color: var(--bgColor);
+  margin: 0 auto;
+}
+.main_container {
+  margin: 0 auto;
+  height: 100vh;
+  max-width: 668px;
+}
+.top_section_container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--textColor);
+  padding: 15px;
+}
+.logo_container h1 {
+  letter-spacing: 10px;
+}
+.btn_container button {
+  padding: 10px;
+  background-color: var(--btnColor);
+  border: none;
+  box-shadow: 5px 5px 20px 0 rgba(0, 0, 0, 8%);
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 500;
+  border-radius: 5px;
+  color: var(--bgColor);
+}
+.logo_container span {
+  color: var(--btnColor);
+}
+.balance_container {
+  padding: 15px;
+  height: 100px;
+  background-color: var(--textColor);
+}
+.balance_container p {
+  margin-top: 15px;
+  color: var(--btnColor);
+  font-size: 18px;
+}
+.toggle_item_container {
+  padding: 30px 15px;
+  display: grid;
+  grid-template-columns: auto auto auto;
+  gap: 20px;
+  background-color: var(--textColor);
+  border-radius: 0 0 12px 12px;
+}
+/* ==========js contorl class for toggle  strat=========== */
+.remove {
+  border: 1px solid rgb(224, 224, 224);
+}
+
+.active {
+  background-color: var(--hoverColor);
+  color: var(--btnColor);
+}
+
+/*============= js contorl class for toggle  end============ */
+
+.toggle_item_container .toggle_item {
+  display: inline-block;
+  border: 1px solid rgb(224, 224, 224);
+  padding: 15px;
+  text-align: center;
+  /* background-color: var(--textColor); */
+  cursor: pointer;
+  border-radius: 5px;
+  box-shadow: 2px 2px 10px 0 rgba(0, 0, 0, 8%);
+  transition: 0.4s ease;
+}
+
+.toggle_item:hover {
+  background-color: var(--hoverColor);
+  color: var(--btnColor);
+}
+.toggle_item i {
+  color: var(--btnColor);
+  font-size: 35px;
+  transition: 0.4s ease;
+  margin-bottom: 8px;
+  padding: 5px;
+  border-radius: 50px;
+}
+.toggle_item h3 {
+  margin-bottom: 5px;
+  font-size: 14px;
+}
+
+.toggle_item:hover.toggle_item i {
+  color: var(--btnColor);
+}
+
+/* all form_container  */
+
+/* add_money_parent container  */
+.form_container {
+  padding: 15px;
+}
+.form_container .form {
+  border-radius: 10px;
+}
+.add_money_parent,
+.cash_out_parent,
+.Coupon_parent,
+.Pay_Bill_parent {
+  padding: 15px;
+  background-color: var(--textColor);
+  box-shadow: -5px 0 10px 0 rgba(0, 0, 0, 8%);
+  margin-top: 30px;
+}
+
+/*============= default display none start here ============ */
+.cash_out_parent,
+.Coupon_parent,
+.Pay_Bill_parent {
+  display: none;
+}
+/*============== default display none end here ============ */
+
+.add_money_parent h4,
+.cash_out_parent h4,
+.Coupon_parent h4,
+.Pay_Bill_parent h4 {
+  margin-bottom: 12px;
+  font-size: 20px;
+}
+
+.mobile_container input,
+.amount_container input,
+.password_container input,
+.bonus_container input,
+.Pay_Bill_container input {
+  display: block;
+  padding: 12px;
+  margin-top: 15px;
+  width: 100%;
+  outline: none;
+  border: none;
+  background-color: var(--bgColor);
+  border-radius: 5px;
+}
+.mobile_container label,
+.amount_container label,
+.bonus_container label {
+  font-weight: 500;
+}
+.mobile_container,
+.bonus_container {
+  border-bottom: 1px solid rgb(222, 222, 222);
+}
+.password_container,
+.amount_container,
+.bonus_container {
+  margin-top: 10px;
+  border-bottom: 1px solid rgb(218, 218, 218);
+}
+
+.login_btn_container {
+  margin-top: 20px;
+}
+.login_btn_container button {
+  padding: 10px 24px;
+  width: 100%;
+  background-color: var(--btnColor);
+  border: none;
+  color: var(--textColor);
+  font-weight: 500;
+  cursor: pointer;
+}
+#my_form {
+  background-color: var(--textColor);
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 5px 5px 20px 0 rgba(0, 0, 0, 8%);
+}

@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PayFast</title>
+
+    <!-- font-awesome cdn  -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+     <!-- google font  -->
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <!-- css link  -->
+    <link rel="stylesheet" href="./stylesheet/home.css" />
+  </head>
+  <body>
+    <!-- home page start here  -->
+    <section class="main_container">
+      <!-- text container start here  -->
+
+      <div class="top_section_container">
+        <!-- logo or balance  -->
+        <div class="logo_container">
+          <h1><span>Pay</span>Fast</h1>
+        </div>
+        <!-- logout btn  -->
+        <div class="btn_container">
+          <button id="log_out_btn">
+            <i class="fa-solid fa-arrow-right-from-bracket"></i>
+          </button>
+        </div>
+      </div>
+
+      <div class="balance_container">
+        <div>
+            <h2>🔥 Welcome to Payooo!</h2>
+            <p>Enjoy easy and convenient financial services with us. Cashout charge is low and </p>
+        </div>
+      </div>
+
+
+       <!-- toggle item container -------- -->
+    <div class="toggle_item_container">
+        <div class="toggle_item" id="add_money_btn">
+            <i class="fa-solid fa-comment-dollar"></i>
+            <h3>Add Money</h3>
+        </div>
+        <div class="toggle_item" id="cash_out_btn">
+            <i class="fa-solid fa-bangladeshi-taka-sign"></i>
+            <h3>Cash Out</h3>
+        </div>
+        <div class="toggle_item" id="Recharge_btn">
+           <i class="fa-solid fa-mobile-screen-button"></i>
+            <h3>Recharge</h3>
+        </div>
+        <div class="toggle_item" id="Pay_Bill_btn">
+            <i class="fa-solid fa-file-invoice-dollar"></i>
+            <h3>Pay Bill</h3>
+        </div>
+        <div class="toggle_item" id="Get_Bonus_btn">
+            <i class="fa-solid fa-comment-dollar"></i>
+            <h3>Get Bonus</h3>
+        </div>
+        <div class="toggle_item" id="Hostory_btn">
+            <i class="fa-solid fa-outdent"></i>
+            <h3>Hostory</h3>
+        </div>
+      </div>
+
+      <!-- form container start here  -->
+      <div class="form_container">
+        <form action="">
+            <!-- add money container  -->
+          <section class="add_money_parent form" id="add-money">
+            <div>
+                <h4>Add money</h4>
+            </div>
+              <!-- mobile number container  -->
+          <div class="mobile_container">
+            <label for="mobile">Account Number</label>
+            <input type="text" name="mobile" placeholder="Enter 11 digit account number">
+          </div>
+
+            <!-- amount container  -->
+          <div class="amount_container">
+            <label for="mobile">Amount to Add</label>
+            <input type="text" name="mobile" placeholder="Add Amount to withdraw">
+          </div>
+
+            <!-- password container  -->
+          <div class="password_container">
+            <label for="mobile">Pin Number</label>
+            <input type="password" name="mobile" placeholder="Enter 4 digit pin number">
+          </div>
+
+          <!-- login button  -->
+          <div class="login_btn_container">
+           <button id="login_btn">Add Money</button>
+          </div>
+          </section>
+
+          <!-- cash out container -------->
+
+           <section class="cash_out_parent form" id="cash-out-form">
+            <div>
+                <h4>Cash Out</h4>
+            </div>
+              <!-- mobile number container  -->
+          <div class="mobile_container">
+            <label for="mobile">Agent Number</label>
+            <input type="text" name="mobile" placeholder="Enter 11 digit number">
+          </div>
+
+            <!-- amount container  -->
+          <div class="amount_container">
+            <label for="mobile">Amount</label>
+            <input type="text" name="mobile" placeholder="Enter amount to withdraw">
+          </div>
+
+            <!-- password container  -->
+          <div class="password_container">
+            <label for="mobile">Pin Number</label>
+            <input type="password" name="mobile" placeholder="Enter 4 digit pin number">
+          </div>
+
+          <!-- login button  -->
+          <div class="login_btn_container">
+           <button id="login_btn">withdraw</button>
+          </div>
+          </section>
+
+
+          <!------------ Pay Bill form ----------- -->
+            <section class="Pay_Bill_parent form" id="Pay Bill-form">
+            <div>
+                <h4>Pay Bill</h4>
+            </div>
+              <!-- mobile number container  -->
+          <div class="Pay_Bill_container">
+            <label for="mobile">Biller Account Number</label>
+            <input type="text" name="mobile" placeholder="Enter account number">
+          </div>
+
+            <!-- amount container  -->
+          <div class="amount_container">
+            <label for="mobile">Amount to Pay</label>
+            <input type="text" name="mobile" placeholder="Add Amount to pay">
+          </div>
+
+            <!-- password container  -->
+          <div class="password_container">
+            <label for="mobile">Pin Number</label>
+            <input type="password" name="mobile" placeholder="Enter 4 digit pin number">
+          </div>
+
+          <!-- login button  -->
+          <div class="login_btn_container">
+           <button id="login_btn">Pay Now</button>
+          </div>
+          </section>
+
+           <!-- ----------Get Bonus form------------- -->
+          <section class="Coupon_parent form" id="bonus-form">
+            <!-- Bonus Coupon container -->
+             <div>
+                <h4>Get Bonus</h4>
+             </div>
+             <div class="bonus_container">
+
+              <label for="mobile">Enter Bonus Coupon</label>
+              <input type="text" name="mobile" placeholder="Enter your coupon">
+             </div>
+            <!-- Get Bonus button ---------- -->
+             <div class="login_btn_container">
+             <button id="login_btn">Get Bonus</button>
+             </div>
+            </section>
+          </section>
+
+           
+
+        </form>
+      </div>
+    </section>
+
+    <script src="./script/home.js"></script>
+  </body>
+</html>
